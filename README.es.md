@@ -4,7 +4,32 @@
 <a href="https://www.breatheco.de"><img height="280" align="right" src="https://raw.githubusercontent.com/breatheco-de/python-flask-api-tutorial/3ffb90ea974146f57a3bdfd59665b4c4d5d05197/.breathecode/assets/badge.svg"></a>
 <!--endhide-->
 
-Este es un tutorial interactivo que te enseñará cómo crear una API usando el framework Python Flask y Pipenv
+Este es un tutorial interactivo que te enseñará cómo crear una API usando el framework Python Flask y Pipenv.
+
+## Implementación completada
+
+Este repositorio contiene la API REST de lista de tareas terminada y almacenada en memoria:
+
+- `GET /todos` devuelve la lista actual de tareas.
+- `POST /todos` recibe una tarea en JSON y devuelve la lista actualizada.
+- `DELETE /todos/<int:position>` elimina una tarea por su posición y devuelve la lista actualizada.
+
+Los datos se guardan en memoria con fines educativos y se reinician cuando vuelve a iniciarse el servidor Flask.
+
+## Ejecución local
+
+```bash
+pipenv install
+pipenv run python src/app.py
+```
+
+La API estará disponible en `http://127.0.0.1:3245`.
+
+Ejemplo:
+
+```bash
+curl http://127.0.0.1:3245/todos
+```
 
 <onlyfor saas="false" withBanner="false">
     

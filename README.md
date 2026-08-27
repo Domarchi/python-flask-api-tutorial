@@ -5,6 +5,31 @@
 
 This is an interactive tutorial that will teach you how to create an API using the Flask framework on Python and Pipenv.
 
+## Completed implementation
+
+This repository contains the completed in-memory Todo List REST API:
+
+- `GET /todos` returns the current list of todos.
+- `POST /todos` receives a JSON todo and returns the updated list.
+- `DELETE /todos/<int:position>` removes a todo by its list position and returns the updated list.
+
+The data is stored in memory for learning purposes and resets whenever the Flask server restarts.
+
+## Run locally
+
+```bash
+pipenv install
+pipenv run python src/app.py
+```
+
+The API will be available at `http://127.0.0.1:3245`.
+
+Example request:
+
+```bash
+curl http://127.0.0.1:3245/todos
+```
+
 <onlyfor saas="false" withBanner="false">
     
 ## 🌱 How to start this project
